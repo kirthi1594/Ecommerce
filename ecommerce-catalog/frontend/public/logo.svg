@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Shopping bag body -->
+  <rect x="10" y="24" width="44" height="34" rx="4" fill="#2563eb"/>
+  <!-- Bag handle -->
+  <path d="M22 24v-6a10 10 0 0 1 20 0v6" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- S letter -->
+  <text x="32" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="white">S</text>
+</svg>
